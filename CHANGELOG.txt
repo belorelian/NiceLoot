@@ -1,0 +1,29 @@
+Nice Loot! - patch notes
+by Belorelian <Order of the Lightforged>
+
+1.0.4
+- "Valuable loot" now scales with your level (new setting "By level", the default):
+  level 1-9: 1s, 10-19: 3s, 20-29: 7s, 30-39: 12s, 40-49: 20s, 50-54: 35s, 55-59: 50s, 60: 1g.
+
+1.0.3
+- Safer in groups: a loot message the game hides from addons is skipped instead of causing an error.
+
+1.0.2
+- Groups and dungeons: loot you win with Need or Greed (or get from the master looter) now gets
+  its popup too. Items that went to someone else no longer pop up for you.
+
+1.0.1
+- Nice Loot! now has its own page in the game's Options > AddOns list, with all its settings.
+- Icon in the AddOns list, and an entry in the minimap's AddOns button (left-click: settings,
+  right-click: preview).
+
+1.0.0
+- First release: the Nice Loot feature from PlunderLog as its own addon.
+- A chime and a small popup for green, blue and epic loot, glowing in the item's colour, with its value.
+- "Valuable loot!" popup with a coin sound for anything worth 20 silver or more, whatever its quality.
+- Auction prices from Auctionator where known, otherwise the vendor price.
+- Up to four popups stack; looting more of the same raises the count.
+- Settings window (/niceloot): quality and value thresholds, sounds, chat line, popup size.
+- Move the popups anywhere with /niceloot move. Preview with /niceloot test.
+- Works alongside PlunderLog: items PlunderLog is tracking keep PlunderLog's own celebration,
+  and PlunderLog leaves the nice-loot popups to this addon.

@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: |cff1eff00Nice|r |cff0070ddLoot|r|cffa335ee!|r
+## Notes: Every good drop gets its moment: a chime and a small popup for green, blue and epic loot, and for anything valuable.
+## Author: Belorelian
+## Version: 1.0.4
+## OptionalDeps: Auctionator
+## IconTexture: Interface\Icons\INV_Misc_Gem_Variety_01
+## AddonCompartmentFunc: NiceLoot_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: NiceLoot_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: NiceLoot_OnAddonCompartmentLeave
+## SavedVariables: NiceLootDB
+
+NiceLoot.lua
+Options.lua
